@@ -1,0 +1,6 @@
+{
+  "name": "Orrery",
+  "description": "A personal project constellation portfolio that automatically showcases public GitHub games, projects, tools, and documentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

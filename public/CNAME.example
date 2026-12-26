@@ -1,0 +1,7 @@
+# Optional custom domain for GitHub Pages.
+# To use a custom domain:
+# 1. Rename this file from CNAME.example to CNAME
+# 2. Replace the line below with your own domain (no https:// and no trailing slash)
+# 3. Point your DNS records to GitHub Pages (see README.md)
+# Note: This file does not purchase, register, or verify a domain for you.
+projects.yourdomain.com
